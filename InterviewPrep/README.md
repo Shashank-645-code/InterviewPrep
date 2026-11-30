@@ -1,6 +1,6 @@
 <div align="center">
 
-🎯 InterviewIQ
+🎯 InterviewPrep
 
 AI-Powered Mock Interview Platform
 
